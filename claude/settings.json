@@ -90,9 +90,12 @@
       "Agent(isolation:worktree)",
       "Agent(statusline-setup)",
       "AskUserQuestion",
+      "DesignSync",
       "EnterPlanMode",
       "EnterWorktree",
       "ExitWorktree",
+      "FetchInboxMessage",
+      "ReadNotifications",
       "RemoteTrigger",
       "ReportFindings",
       "ScheduleWakeup"

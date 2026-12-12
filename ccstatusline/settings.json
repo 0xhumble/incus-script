@@ -56,11 +56,7 @@
         "numberFormat": {
           "style": "compact"
         },
-        "rawValue": true,
-        "metadata": {
-          "display": "time",
-          "invert": "false"
-        }
+        "rawValue": true
       }
     ],
     [],
@@ -68,21 +64,8 @@
   ],
   "colorLevel": 3,
   "defaultPadding": " ",
-  "defaultPaddingSide": "both",
-  "inheritSeparatorColors": false,
-  "globalBold": false,
-  "gitCacheTtlSeconds": 5,
-  "terminalWidthCacheTtlSeconds": 5,
-  "customCommandCacheTtlSeconds": 0,
-  "minimalistMode": false,
   "powerline": {
     "enabled": true,
-    "separators": [
-      ""
-    ],
-    "separatorInvertBackground": [
-      false
-    ],
     "startCaps": [
       ""
     ],
@@ -92,6 +75,5 @@
     "theme": "gruvbox",
     "autoAlign": true,
     "continueThemeAcrossLines": true
-  },
-  "exportedBy": "2.2.34"
+  }
 }
