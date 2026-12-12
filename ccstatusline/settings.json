@@ -1,0 +1,97 @@
+{
+  "version": 4,
+  "lines": [
+    [
+      {
+        "id": "1",
+        "type": "model",
+        "rawValue": true
+      },
+      {
+        "id": "5165b904-cfee-4fad-bca7-506486c9c64d",
+        "type": "thinking-effort",
+        "rawValue": true
+      },
+      {
+        "id": "79b4fb98-7ab8-43a4-a8bb-21524bb8e00f",
+        "type": "cache-hit-rate",
+        "numberFormat": {
+          "style": "compact"
+        },
+        "rawValue": true,
+        "metadata": {
+          "cacheScopeSession": "true"
+        }
+      },
+      {
+        "id": "6109d25e-fc1f-461a-a0ef-c2dd4b1f2237",
+        "type": "output-speed",
+        "numberFormat": {
+          "style": "compact"
+        },
+        "rawValue": true,
+        "metadata": {
+          "windowSeconds": "120"
+        }
+      },
+      {
+        "id": "314678c1-e3c5-42c1-9e7f-4cf0e85913cf",
+        "type": "context-length",
+        "numberFormat": {
+          "style": "compact"
+        },
+        "rawValue": true
+      },
+      {
+        "id": "2ab2bf2d-eae9-43fe-bd63-c13a6cf024ad",
+        "type": "cache-timer",
+        "rawValue": true,
+        "metadata": {
+          "ttlSeconds": "3600"
+        }
+      },
+      {
+        "id": "05863273-4302-4214-bd5e-528e145ebf94",
+        "type": "weekly-usage",
+        "numberFormat": {
+          "style": "compact"
+        },
+        "rawValue": true,
+        "metadata": {
+          "display": "time",
+          "invert": "false"
+        }
+      }
+    ],
+    [],
+    []
+  ],
+  "colorLevel": 3,
+  "defaultPadding": " ",
+  "defaultPaddingSide": "both",
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "gitCacheTtlSeconds": 5,
+  "terminalWidthCacheTtlSeconds": 5,
+  "customCommandCacheTtlSeconds": 0,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": true,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [
+      ""
+    ],
+    "endCaps": [
+      ""
+    ],
+    "theme": "gruvbox",
+    "autoAlign": true,
+    "continueThemeAcrossLines": true
+  },
+  "exportedBy": "2.2.34"
+}

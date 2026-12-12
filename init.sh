@@ -54,3 +54,5 @@ else
   echo "CLAUDE_CODE_OAUTH_TOKEN is not set" >&2
   false
 fi
+mkdir -p /root/.config/ccstatusline
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/ccstatusline/settings.json -o /root/.config/ccstatusline/settings.json
