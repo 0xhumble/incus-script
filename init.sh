@@ -55,8 +55,7 @@ else
   false
 fi
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/claude/CLAUDE.md -o /root/.claude/CLAUDE.md
-mkdir -p /root/.config/ccstatusline
-curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/ccstatusline/settings.json -o /root/.config/ccstatusline/settings.json
+curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/ccstatusline/settings.json -o /root/.config/ccstatusline/settings.json
 if [ -n "$GH_AUTH_TOKEN" ]; then
   printf '%s\n' "$GH_AUTH_TOKEN" | gh auth login -h github.com -p https --with-token
   gh auth setup-git
@@ -80,8 +79,7 @@ git config --global init.defaultBranch main
 curl -fsSL https://pi.dev/install.sh | sh
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/settings.json -o /root/.pi/agent/settings.json
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/AGENTS.md -o /root/.pi/agent/AGENTS.md
-mkdir -p /root/.pi/agent/extensions
-curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/extensions/mistral-metadata.ts -o /root/.pi/agent/extensions/mistral-metadata.ts
+curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/extensions/mistral-metadata.ts -o /root/.pi/agent/extensions/mistral-metadata.ts
 if [ -n "$MISTRAL_API_KEY" ]; then
   node -e '
     const fs = require("fs");
@@ -96,5 +94,5 @@ else
   false
 fi
 curl -fsSL https://antigravity.google/cli/install.sh | bash
-mkdir -p /root/.gemini/antigravity-cli
-curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/settings.json -o /root/.gemini/antigravity-cli/settings.json
+curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/settings.json -o /root/.gemini/antigravity-cli/settings.json
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/statusline.py -o /root/.gemini/antigravity-cli/statusline.py

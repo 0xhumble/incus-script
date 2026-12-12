@@ -7,6 +7,10 @@
   "pickerGrouping": "grouped",
   "queuedMessages": "send-immediately",
   "showFeedbackSurvey": false,
+  "showThinking": true,
+  "statusLine": {
+    "command": "python3 ~/.gemini/antigravity-cli/statusline.py"
+  },
   "toolPermission": "always-proceed",
   "trustedWorkspaces": [
     "/root"
