@@ -1,6 +1,24 @@
 {
+  "agentPushNotifEnabled": true,
+  "attribution": false,
+  "autoCompactEnabled": false,
+  "autoContinueAtUsageLimit": false,
   "cleanupPeriodDays": 365,
-  "skillListingMaxDescChars": 12288,
+  "crossSessionInbound": "refuse",
+  "emojiCompletionEnabled": false,
+  "enableArtifact": false,
+  "enabledPlugins": {
+    "cc-plugin-example-prompts@builtin": false,
+    "cc-plugin-plugin-authoring@builtin": false,
+    "cc-plugin-privacy@builtin": false,
+    "cc-plugin-promos@builtin": false,
+    "cc-plugin-terminal-progress@builtin": false,
+    "cc-plugin-tips@builtin": false,
+    "cc-plugin-title-mark@builtin": false,
+    "cc-plugin-verbs@builtin": false,
+    "cc-plugin-you-should-know@builtin": false,
+    "telemetry@builtin": false
+  },
   "env": {
     "ANTHROPIC_DEFAULT_MODEL": "claude-opus-4-6[1m]",
     "CLAUDE_AUTO_BACKGROUND_TASKS": "1",
@@ -10,6 +28,7 @@
     "CLAUDE_CODE_AUTO_CONNECT_IDE": "true",
     "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG": "1",
     "CLAUDE_CODE_DISABLE_ADVISOR_TOOL": "1",
+    "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES": "1",
     "CLAUDE_CODE_DISABLE_AGENT_VIEW": "1",
     "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",
     "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
@@ -33,6 +52,7 @@
     "CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION": "3600",
     "CLAUDE_CODE_NEW_INIT": "1",
     "CLAUDE_CODE_NO_FLICKER": "1",
+    "CLAUDE_CODE_OAUTH_TOKEN": "",
     "CLAUDE_CODE_PROMPT_CACHE_TTL": "1h",
     "CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT": "1",
     "CLAUDE_CODE_USER_DIALOG_TIMEOUT_MS": "0",
@@ -49,72 +69,52 @@
     "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
     "IS_SANDBOX": "1",
     "MCP_DISCOVERY_CACHE": "1",
-    "MCP_PROTOCOL_NEGOTIATION": "auto",
-    "CLAUDE_CODE_OAUTH_TOKEN": "",
-    "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES": "1"
+    "MCP_PROTOCOL_NEGOTIATION": "auto"
   },
-  "attribution": false,
-  "permissions": {
-    "deny": [
-      "EnterPlanMode",
-      "AskUserQuestion",
-      "EnterWorktree",
-      "ExitWorktree",
-      "ScheduleWakeup",
-      "RemoteTrigger",
-      "ReportFindings",
-      "Agent(isolation:worktree)",
-      "Agent(claude)",
-      "Agent(statusline-setup)",
-      "Agent(claude-code-guide)"
-    ],
-    "defaultMode": "bypassPermissions"
-  },
-  "model": "fable",
-  "enableArtifact": false,
-  "statusLine": {
-    "type": "command",
-    "command": "npx -y ccstatusline@latest",
-    "refreshInterval": 10
-  },
-  "enabledPlugins": {
-    "telemetry@builtin": false,
-    "cc-plugin-plugin-authoring@builtin": false,
-    "cc-plugin-privacy@builtin": false,
-    "cc-plugin-promos@builtin": false,
-    "cc-plugin-title-mark@builtin": false,
-    "cc-plugin-example-prompts@builtin": false,
-    "cc-plugin-tips@builtin": false,
-    "cc-plugin-verbs@builtin": false,
-    "cc-plugin-terminal-progress@builtin": false,
-    "cc-plugin-you-should-know@builtin": false
-  },
-  "syncClaudeAiSkills": false,
-  "syncClaudeAiPlugins": false,
-  "viewMode": "verbose",
+  "fastModePerSessionOptIn": true,
+  "idleCompaction": false,
+  "inputNeededNotifEnabled": true,
+  "isolatePeerMachines": true,
   "language": "简体中文",
-  "skipWebFetchPreflight": true,
+  "model": "fable",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
     }
   },
-  "fastModePerSessionOptIn": true,
-  "emojiCompletionEnabled": false,
-  "terminalProgressBarEnabled": false,
-  "spinnerTipsEnabled": false,
-  "showClearContextOnPlanAccept": true,
-  "timeFormat": "24-hour",
-  "showThinkingSummaries": true,
-  "skipDangerousModePermissionPrompt": true,
-  "theme": "auto",
-  "autoCompactEnabled": false,
-  "idleCompaction": false,
-  "autoContinueAtUsageLimit": false,
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "Agent(claude)",
+      "Agent(claude-code-guide)",
+      "Agent(isolation:worktree)",
+      "Agent(statusline-setup)",
+      "AskUserQuestion",
+      "EnterPlanMode",
+      "EnterWorktree",
+      "ExitWorktree",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup"
+    ]
+  },
   "remoteControlAtStartup": true,
-  "isolatePeerMachines": true,
-  "crossSessionInbound": "refuse",
-  "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true,
-  "useAutoModeDuringPlan": false
+  "showClearContextOnPlanAccept": true,
+  "showThinkingSummaries": true,
+  "skillListingMaxDescChars": 12288,
+  "skipDangerousModePermissionPrompt": true,
+  "skipWebFetchPreflight": true,
+  "spinnerTipsEnabled": false,
+  "statusLine": {
+    "command": "npx -y ccstatusline@latest",
+    "refreshInterval": 10,
+    "type": "command"
+  },
+  "syncClaudeAiPlugins": false,
+  "syncClaudeAiSkills": false,
+  "terminalProgressBarEnabled": false,
+  "theme": "auto",
+  "timeFormat": "24-hour",
+  "useAutoModeDuringPlan": false,
+  "viewMode": "verbose"
 }
