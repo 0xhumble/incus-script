@@ -7,10 +7,38 @@ export SHELL=/bin/bash
 LOG=/root/init.log
 TMP=$(mktemp)
 HAS_ERROR=0
+
+finish() {
+  {
+    [ "$HAS_ERROR" -eq 0 ] && echo "STATUS: OK" || echo "STATUS: ERROR"
+    cat "$TMP"
+  } > "$LOG"
+
+  cat > /etc/profile.d/99-init-status.sh <<EOF
+if [ -t 1 ]; then
+  head -n 1 "$LOG"
+  rm -f /etc/profile.d/99-init-status.sh
+fi
+EOF
+
+  rm -f "$TMP" "$0"
+}
+
 trap 'HAS_ERROR=1' ERR
-trap '{ [ "$HAS_ERROR" -eq 0 ] && echo "STATUS: OK" || echo "STATUS: ERROR"; cat "$TMP"; } > "$LOG"; rm -f "$TMP"' EXIT
+trap finish EXIT
 
 exec > "$TMP" 2>&1
 
 curl -fsSL https://fnm.vercel.app/install | bash
 source /root/.bashrc
+fnm install --latest
+curl -LsSf https://astral.sh/uv/install.sh | sh
+source "$HOME/.local/bin/env"
+uv python install
+npm install -g firecrawl-cli
+if [ -n "$FIRECRAWL_API_KEY" ]; then
+  firecrawl login --api-key "$FIRECRAWL_API_KEY"
+else
+  echo "FIRECRAWL_API_KEY is not set" >&2
+  false
+fi
