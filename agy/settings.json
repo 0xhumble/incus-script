@@ -1,0 +1,25 @@
+{
+  "agentMode": "accept-edits",
+  "allowNonWorkspaceAccess": true,
+  "altScreenMode": "always",
+  "historySize": -1,
+  "model": "Gemini 4 Neon (High)",
+  "pickerGrouping": "grouped",
+  "queuedMessages": "send-immediately",
+  "showFeedbackSurvey": false,
+  "toolPermission": "always-proceed",
+  "trustedWorkspaces": [
+    "/root"
+  ],
+  "usageIndicators": [
+    "context",
+    "quota",
+    "reset"
+  ],
+  "verbosity": "high",
+  "voice": {
+    "fullDuplex": true,
+    "voice": "Lora",
+    "voiceMode": "live"
+  }
+}

@@ -96,3 +96,5 @@ else
   false
 fi
 curl -fsSL https://antigravity.google/cli/install.sh | bash
+mkdir -p /root/.gemini/antigravity-cli
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/settings.json -o /root/.gemini/antigravity-cli/settings.json
