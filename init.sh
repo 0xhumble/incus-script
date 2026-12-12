@@ -79,6 +79,7 @@ fi
 git config --global init.defaultBranch main
 curl -fsSL https://pi.dev/install.sh | sh
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/settings.json -o /root/.pi/agent/settings.json
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/AGENTS.md -o /root/.pi/agent/AGENTS.md
 mkdir -p /root/.pi/agent/extensions
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/extensions/mistral-metadata.ts -o /root/.pi/agent/extensions/mistral-metadata.ts
 if [ -n "$MISTRAL_API_KEY" ]; then
@@ -94,3 +95,4 @@ else
   echo "MISTRAL_API_KEY is not set" >&2
   false
 fi
+curl -fsSL https://antigravity.google/cli/install.sh | bash
