@@ -56,3 +56,10 @@ else
 fi
 mkdir -p /root/.config/ccstatusline
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/ccstatusline/settings.json -o /root/.config/ccstatusline/settings.json
+if [ -n "$GH_AUTH_TOKEN" ]; then
+  printf '%s\n' "$GH_AUTH_TOKEN" | gh auth login -h github.com -p https --with-token
+  gh auth setup-git
+else
+  echo "GH_AUTH_TOKEN is not set" >&2
+  false
+fi
