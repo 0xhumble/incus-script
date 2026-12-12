@@ -42,3 +42,15 @@ else
   echo "FIRECRAWL_API_KEY is not set" >&2
   false
 fi
+curl -fsSL https://claude.ai/install.sh | bash
+if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+  curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/claude/settings.json | node -e '
+    const fs = require("fs");
+    const cfg = JSON.parse(fs.readFileSync(0, "utf8"));
+    cfg.env.CLAUDE_CODE_OAUTH_TOKEN = process.env.CLAUDE_CODE_OAUTH_TOKEN;
+    fs.writeFileSync("/root/.claude/settings.json", JSON.stringify(cfg, null, 2) + "\n");
+  '
+else
+  echo "CLAUDE_CODE_OAUTH_TOKEN is not set" >&2
+  false
+fi
