@@ -79,3 +79,16 @@ fi
 git config --global init.defaultBranch main
 curl -fsSL https://pi.dev/install.sh | sh
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/settings.json -o /root/.pi/agent/settings.json
+if [ -n "$MISTRAL_API_KEY" ]; then
+  node -e '
+    const fs = require("fs");
+    fs.writeFileSync(
+      "/root/.pi/agent/auth.json",
+      JSON.stringify({ mistral: { type: "api_key", key: process.env.MISTRAL_API_KEY } }, null, 2) + "\n",
+      { mode: 0o600 },
+    );
+  '
+else
+  echo "MISTRAL_API_KEY is not set" >&2
+  false
+fi

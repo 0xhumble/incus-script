@@ -3,10 +3,18 @@
     "mode": "only"
   },
   "collapseChangelog": true,
+  "defaultModel": "deepseek-v4-1-flash-1017",
+  "defaultProvider": "mistral",
+  "defaultThinkingLevel": "high",
   "defaultTools": [
     "+codemode"
   ],
   "enableSkillCommands": false,
+  "enabledModels": [
+    "mistral/deepseek-v4-1-flash-1017",
+    "mistral/zai-glm-5-3-flash",
+    "mistral/zai-glm-5-4"
+  ],
   "followUpMode": "all",
   "fullscreenExitOutput": "resume-hint",
   "images": {
