@@ -76,3 +76,4 @@ else
   echo "GIT_USER_EMAIL is not set" >&2
   false
 fi
+git config --global init.defaultBranch main
