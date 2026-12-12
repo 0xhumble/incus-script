@@ -79,6 +79,8 @@ fi
 git config --global init.defaultBranch main
 curl -fsSL https://pi.dev/install.sh | sh
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/settings.json -o /root/.pi/agent/settings.json
+mkdir -p /root/.pi/agent/extensions
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/extensions/mistral-metadata.ts -o /root/.pi/agent/extensions/mistral-metadata.ts
 if [ -n "$MISTRAL_API_KEY" ]; then
   node -e '
     const fs = require("fs");
