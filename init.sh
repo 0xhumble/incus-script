@@ -98,4 +98,5 @@ curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-sc
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/statusline.py -o /root/.gemini/antigravity-cli/statusline.py
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/AGENTS.md -o /root/.gemini/AGENTS.md
 curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/config.json -o /root/.gemini/config/config.json
+curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/agents/minimal.md -o /root/.gemini/config/agents/minimal.md
 echo 'export AGY_CLI_AUTO_COMPACT_OVERRIDE=100%' >> /root/.bashrc
