@@ -108,6 +108,7 @@ cat > /etc/profile.d/99-remote-control.sh <<'EOF'
 if [ -t 1 ]; then
   if /root/.local/bin/agy login --status >/dev/null 2>&1; then
     if /root/.local/bin/agy remote-control start --name "$(hostname -s)"; then
+      echo "agy: remote-control registered"
       rm -f /etc/profile.d/99-remote-control.sh
     fi
   else
