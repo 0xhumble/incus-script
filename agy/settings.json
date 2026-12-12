@@ -15,11 +15,6 @@
   "trustedWorkspaces": [
     "/root"
   ],
-  "usageIndicators": [
-    "context",
-    "quota",
-    "reset"
-  ],
   "verbosity": "high",
   "voice": {
     "fullDuplex": true,

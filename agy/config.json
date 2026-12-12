@@ -1,0 +1,11 @@
+{
+  "plugins": {
+    "swarm": {
+      "enabled": false
+    }
+  },
+  "userSettings": {
+    "fontSize": 16,
+    "themeMode": "THEME_MODE_LIGHT"
+  }
+}
