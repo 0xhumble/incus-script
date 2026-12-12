@@ -107,7 +107,7 @@ echo "alias agy='agy --agent Minimal'" >> /root/.bashrc
 cat > /etc/profile.d/99-remote-control.sh <<'EOF'
 if [ -t 1 ]; then
   if /root/.local/bin/agy login --status >/dev/null 2>&1; then
-    if /root/.local/bin/agy remote-control start; then
+    if /root/.local/bin/agy remote-control start --name "$(hostname -s)"; then
       rm -f /etc/profile.d/99-remote-control.sh
     fi
   else
