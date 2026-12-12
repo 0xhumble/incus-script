@@ -104,3 +104,14 @@ curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-sc
 curl -fsSL --create-dirs https://raw.githubusercontent.com/1PercentSync/incus-script/main/agy/skills/session-reader/scripts/parse_session.py -o /root/.gemini/config/skills/session-reader/scripts/parse_session.py
 echo 'export AGY_CLI_AUTO_COMPACT_OVERRIDE=100%' >> /root/.bashrc
 echo "alias agy='agy --agent Minimal'" >> /root/.bashrc
+cat > /etc/profile.d/99-remote-control.sh <<'EOF'
+if [ -t 1 ]; then
+  if /root/.local/bin/agy login --status >/dev/null 2>&1; then
+    if /root/.local/bin/agy remote-control start; then
+      rm -f /etc/profile.d/99-remote-control.sh
+    fi
+  else
+    echo "agy: not logged in (remote-control not registered)"
+  fi
+fi
+EOF
