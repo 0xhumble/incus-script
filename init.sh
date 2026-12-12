@@ -54,6 +54,7 @@ else
   echo "CLAUDE_CODE_OAUTH_TOKEN is not set" >&2
   false
 fi
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/claude/CLAUDE.md -o /root/.claude/CLAUDE.md
 mkdir -p /root/.config/ccstatusline
 curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/ccstatusline/settings.json -o /root/.config/ccstatusline/settings.json
 if [ -n "$GH_AUTH_TOKEN" ]; then
@@ -61,5 +62,17 @@ if [ -n "$GH_AUTH_TOKEN" ]; then
   gh auth setup-git
 else
   echo "GH_AUTH_TOKEN is not set" >&2
+  false
+fi
+if [ -n "$GIT_USER_NAME" ]; then
+  git config --global user.name "$GIT_USER_NAME"
+else
+  echo "GIT_USER_NAME is not set" >&2
+  false
+fi
+if [ -n "$GIT_USER_EMAIL" ]; then
+  git config --global user.email "$GIT_USER_EMAIL"
+else
+  echo "GIT_USER_EMAIL is not set" >&2
   false
 fi
