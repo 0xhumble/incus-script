@@ -77,3 +77,5 @@ else
   false
 fi
 git config --global init.defaultBranch main
+curl -fsSL https://pi.dev/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/1PercentSync/incus-script/main/pi/settings.json -o /root/.pi/agent/settings.json

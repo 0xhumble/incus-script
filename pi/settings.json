@@ -1,0 +1,26 @@
+{
+  "codemode": {
+    "mode": "only"
+  },
+  "collapseChangelog": true,
+  "defaultTools": [
+    "+codemode"
+  ],
+  "enableSkillCommands": false,
+  "followUpMode": "all",
+  "fullscreenExitOutput": "resume-hint",
+  "images": {
+    "autoResize": false
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "sessionShareDestination": "gist",
+  "steeringMode": "all",
+  "terminal": {
+    "clearOnShrink": true
+  }
+}
