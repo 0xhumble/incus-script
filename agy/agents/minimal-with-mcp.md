@@ -9,5 +9,6 @@ tools:
   - run_command
   - manage_task
   - search_web
+  - schedule
   - call_mcp_tool
 ---

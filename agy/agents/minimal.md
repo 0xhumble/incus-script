@@ -9,4 +9,5 @@ tools:
   - run_command
   - manage_task
   - search_web
+  - schedule
 ---
