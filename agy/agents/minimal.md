@@ -9,4 +9,8 @@ tools:
   - run_command
   - manage_task
   - search_web
+  - schedule
+  - invoke_subagent
+  - send_message
+  - manage_subagents
 ---
