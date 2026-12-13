@@ -1,7 +1,7 @@
 ---
 name: Minimal
 description: " "
-subagent: false
+subagent: true
 tools:
   - read_file
   - write_file
